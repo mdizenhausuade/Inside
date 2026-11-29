@@ -1,0 +1,36 @@
+EQUIPO - ​​​​​​Grupo 10 - Proyecto INSIDE
+
+Matías Dizenhaus
+Mail UADE: mdizenhaus@uade.edu.ar
+Teléfono: 11 3563 6786
+Rol: Coordinación general y Frontend Developer
+
+Julieta Blanc
+Mail UADE: jblanc@uade.edu.ar
+Teléfono: 11 6880 0365
+Rol: UX Researcher y QA
+
+Martina Mingori
+Mail UADE: mmingori@uade.edu.ar
+Teléfono: 11 3159 8755
+Rol: UI Designer y Documentación
+
+MATRIZ DE ROLES Y RESPONSABILIDADES
+
+UX Researcher
+Responsable: Julieta Blanc
+Responsabilidades: Investigación del público objetivo, análisis de necesidades, elaboración de la protopersona y organización de la información recopilada.
+
+UI Designer
+Responsable: Martina Mingori
+Responsabilidades: Participación en la definición de la estructura visual, organización de las secciones, criterios de diseño y coherencia visual del sitio.
+
+Frontend Developer
+Responsable: Matías Dizenhaus
+Responsabilidades: Desarrollo e integración de las páginas mediante HTML, CSS y JavaScript, implementación de funcionalidades y revisión del funcionamiento técnico del sitio.
+
+QA / Documentación
+Responsables: Julieta Blanc, Martina Mingori y Matías Dizenhaus
+Responsabilidades: Revisión del contenido, corrección de errores, verificación de la coherencia entre el brief y el sitio, documentación del proceso y control general de calidad.
+Modalidad de trabajo: Los roles representan las principales áreas de responsabilidad de cada integrante, pero no fueron excluyentes. Las distintas etapas del proyecto se trabajaron de manera colaborativa, con participación de todo el equipo en las decisiones y revisiones.
+
