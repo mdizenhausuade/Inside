@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Materias | Inside</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#principal">Saltar al contenido</a>
+
+  <header>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <div class="container nav-inner">
+        <a class="navbar-brand" href="../index.html">INSIDE</a>
+        <input type="checkbox" id="menu-toggle" class="menu-check">
+        <label for="menu-toggle" class="nav-toggle-label">Menú</label>
+        <ul class="site-menu">
+          <li><a href="materias.html" aria-current="page">Materias</a></li>
+          <li><a href="resena.html">Dejar reseña</a></li>
+          <li><a href="inscripciones.html">Calendario</a></li>
+          <li><a href="perfil.html">Mi perfil</a></li>
+          <li><a href="sobre.html">Sobre Inside</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="principal" class="container py-5">
+    <h1 class="mb-3">Materias</h1>
+    <p class="lead">Consultá el nivel de exigencia, los profesores y las reseñas de cada materia antes de cursar.</p>
+
+    <!-- Buscador del wireframe: sin JavaScript todavía no filtra la tabla -->
+    <form class="buscador mb-4" action="#" method="get" role="search">
+      <label for="buscar-materia" class="form-label">Materia o profesor</label>
+      <div class="d-flex flex-column flex-sm-row gap-2">
+        <input id="buscar-materia" name="buscar" type="search" class="form-control" placeholder="Ej.: Estadística Empresarial I" autocomplete="off">
+        <button type="submit" class="btn btn-primary">Buscar</button>
+      </div>
+    </form>
+
+      <!-- PRIMER AÑO -->
+      <section class="mb-5" aria-labelledby="anio-1">
+        <h3 id="anio-1">Primer año</h3>
+        <div class="table-responsive">
+          <table class="table table-bordered tabla-materias">
+            <caption class="visually-hidden">Materias de primer año con exigencia, profesores, reseñas y última reseña</caption>
+            <thead>
+              <tr>
+                <th scope="col">Materia</th>
+                <th scope="col">Exigencia</th>
+                <th scope="col">Profesores</th>
+                <th scope="col">Reseñas</th>
+                <th scope="col">Última reseña</th>
+                <th scope="col"><span class="visually-hidden">Acción</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="fichadematerias.html">Administración Empresarial I</a></td>
+                <td>3/5</td><td>2</td><td>4</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Administración Empresarial I">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Marketing</a></td>
+                <td>3/5</td><td>3</td><td>6</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Marketing">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Gestión de las personas en las organizaciones</a></td>
+                <td>2/5</td><td>2</td><td>3</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Gestión de las personas en las organizaciones">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Introducción al derecho</a></td>
+                <td>3/5</td><td>2</td><td>2</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Introducción al derecho">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Matemática empresarial I</a></td>
+                <td>4/5</td><td>3</td><td>5</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Matemática empresarial I">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Administración Empresarial II</a></td>
+                <td>3/5</td><td>2</td><td>3</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Administración Empresarial II">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Estadística Empresarial I</a></td>
+                <td>4/5</td><td>4</td><td>6</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Estadística Empresarial I">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Contabilidad I</a></td>
+                <td>4/5</td><td>3</td><td>4</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Contabilidad I">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Escritura y oralidad</a></td>
+                <td>2/5</td><td>2</td><td>1</td><td>2024</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Escritura y oralidad">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Historia Económica Mundial</a></td>
+                <td>2/5</td><td>1</td><td>0</td><td>—</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Historia Económica Mundial">Guardar</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SEGUNDO AÑO -->
+      <section class="mb-5" aria-labelledby="anio-2">
+        <h3 id="anio-2">Segundo año</h3>
+        <div class="table-responsive">
+          <table class="table table-bordered tabla-materias">
+            <caption class="visually-hidden">Materias de segundo año con exigencia, profesores, reseñas y última reseña</caption>
+            <thead>
+              <tr>
+                <th scope="col">Materia</th>
+                <th scope="col">Exigencia</th>
+                <th scope="col">Profesores</th>
+                <th scope="col">Reseñas</th>
+                <th scope="col">Última reseña</th>
+                <th scope="col"><span class="visually-hidden">Acción</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="fichadematerias.html">Comportamiento de compra y consumo</a></td>
+                <td>3/5</td><td>2</td><td>3</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Comportamiento de compra y consumo">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Introducción a la economía</a></td>
+                <td>3/5</td><td>3</td><td>4</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Introducción a la economía">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Investigación de mercados</a></td>
+                <td>3/5</td><td>2</td><td>2</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Investigación de mercados">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Publicidad y promoción</a></td>
+                <td>3/5</td><td>2</td><td>3</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Publicidad y promoción">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Estadística Empresarial II</a></td>
+                <td>4/5</td><td>3</td><td>5</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Estadística Empresarial II">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Comunicación Multimedial</a></td>
+                <td>2/5</td><td>2</td><td>2</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Comunicación Multimedial">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Contabilidad Gerencial</a></td>
+                <td>4/5</td><td>2</td><td>3</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Contabilidad Gerencial">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Logística y Distribución</a></td>
+                <td>3/5</td><td>2</td><td>2</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Logística y Distribución">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Plataformas y negocios web</a></td>
+                <td>3/5</td><td>1</td><td>1</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Plataformas y negocios web">Guardar</button></td>
+              </tr>
+              <tr>
+                <td>Materia optativa</td>
+                <td>—</td><td>—</td><td>—</td><td>—</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar materia optativa de segundo año">Guardar</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TERCER AÑO -->
+      <section class="mb-5" aria-labelledby="anio-3">
+        <h3 id="anio-3">Tercer año</h3>
+        <div class="table-responsive">
+          <table class="table table-bordered tabla-materias">
+            <caption class="visually-hidden">Materias de tercer año con exigencia, profesores, reseñas y última reseña</caption>
+            <thead>
+              <tr>
+                <th scope="col">Materia</th>
+                <th scope="col">Exigencia</th>
+                <th scope="col">Profesores</th>
+                <th scope="col">Reseñas</th>
+                <th scope="col">Última reseña</th>
+                <th scope="col"><span class="visually-hidden">Acción</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="fichadematerias.html">Obligaciones, contratos y sociedades</a></td>
+                <td>4/5</td><td>2</td><td>2</td><td>2024</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Obligaciones, contratos y sociedades">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Desarrollo e innovación en productos</a></td>
+                <td>3/5</td><td>2</td><td>1</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Desarrollo e innovación en productos">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Análisis de datos de mercado</a></td>
+                <td>4/5</td><td>2</td><td>2</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Análisis de datos de mercado">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Sistema de costos</a></td>
+                <td>4/5</td><td>2</td><td>1</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Sistema de costos">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Marketing estratégico</a></td>
+                <td>4/5</td><td>3</td><td>5</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Marketing estratégico">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Inteligencia de negocios y analítica digital</a></td>
+                <td>4/5</td><td>2</td><td>2</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Inteligencia de negocios y analítica digital">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Liderazgo y negociación</a></td>
+                <td>3/5</td><td>2</td><td>1</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Liderazgo y negociación">Guardar</button></td>
+              </tr>
+              <tr>
+                <td>Materia optativa (1 de 3)</td>
+                <td>—</td><td>—</td><td>—</td><td>—</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar materia optativa 1 de 3 de tercer año">Guardar</button></td>
+              </tr>
+              <tr>
+                <td>Materia optativa (2 de 3)</td>
+                <td>—</td><td>—</td><td>—</td><td>—</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar materia optativa 2 de 3 de tercer año">Guardar</button></td>
+              </tr>
+              <tr>
+                <td>Materia optativa (3 de 3)</td>
+                <td>—</td><td>—</td><td>—</td><td>—</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar materia optativa 3 de 3 de tercer año">Guardar</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- CUARTO AÑO -->
+      <section class="mb-5" aria-labelledby="anio-4">
+        <h3 id="anio-4">Cuarto año</h3>
+        <div class="table-responsive">
+          <table class="table table-bordered tabla-materias">
+            <caption class="visually-hidden">Materias de cuarto año con exigencia, profesores, reseñas y última reseña</caption>
+            <thead>
+              <tr>
+                <th scope="col">Materia</th>
+                <th scope="col">Exigencia</th>
+                <th scope="col">Profesores</th>
+                <th scope="col">Reseñas</th>
+                <th scope="col">Última reseña</th>
+                <th scope="col"><span class="visually-hidden">Acción</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="fichadematerias.html">Dirección estratégica de ventas</a></td>
+                <td>4/5</td><td>2</td><td>2</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Dirección estratégica de ventas">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Herramientas para análisis financiero</a></td>
+                <td>4/5</td><td>2</td><td>1</td><td>2024</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Herramientas para análisis financiero">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Estrategias de precios</a></td>
+                <td>3/5</td><td>2</td><td>2</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Estrategias de precios">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Desarrollo internacional de negocios</a></td>
+                <td>3/5</td><td>2</td><td>1</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Desarrollo internacional de negocios">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Análisis y toma de decisiones en marketing</a></td>
+                <td>4/5</td><td>2</td><td>2</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Análisis y toma de decisiones en marketing">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Estrategia de servicios</a></td>
+                <td>3/5</td><td>2</td><td>1</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Estrategia de servicios">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Consultoría</a></td>
+                <td>3/5</td><td>2</td><td>1</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Consultoría">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Construcción y gestión de marcas</a></td>
+                <td>3/5</td><td>2</td><td>2</td><td>2025</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Construcción y gestión de marcas">Guardar</button></td>
+              </tr>
+              <tr>
+                <td><a href="fichadematerias.html">Trabajo integrador final en marketing</a></td>
+                <td>4/5</td><td>2</td><td>1</td><td>2026</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Trabajo integrador final en marketing">Guardar</button></td>
+              </tr>
+              <tr>
+                <td>Examen de inglés</td>
+                <td>—</td><td>—</td><td>—</td><td>—</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar Examen de inglés">Guardar</button></td>
+              </tr>
+              <tr>
+                <td>Materia optativa</td>
+                <td>—</td><td>—</td><td>—</td><td>—</td>
+                <td><button type="button" class="btn btn-outline-primary btn-sm" aria-label="Guardar materia optativa de cuarto año">Guardar</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container small">Inside · Plataforma independiente, sin vínculo institucional con UADE.</div>
+  </footer>
+</body>
+</html>

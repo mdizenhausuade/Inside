@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dejar reseña | Inside</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#principal">Saltar al contenido</a>
+
+  <header>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <div class="container nav-inner">
+        <a class="navbar-brand" href="../index.html">INSIDE</a>
+        <input type="checkbox" id="menu-toggle" class="menu-check">
+        <label for="menu-toggle" class="nav-toggle-label">Menú</label>
+        <ul class="site-menu">
+          <li><a href="materias.html">Materias</a></li>
+          <li><a href="resena.html" aria-current="page">Dejar reseña</a></li>
+                   <li><a href="inscripciones.html" aria-current="page">Calendario</a></li>
+          <li><a href="perfil.html">Mi perfil</a></li>
+          <li><a href="sobre.html">Sobre Inside</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="principal" class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10 col-lg-7">
+        <h1 class="mb-3">Dejá tu reseña</h1>
+        <p class="lead">Tu aporte ayuda a otros alumnos a decidir con criterio. Tu nombre no se publica: solo se muestra que sos alumno verificado y la fecha de cursada.</p>
+
+        <form id="form-resena" class="mt-4">
+          <div class="mb-3">
+            <label for="materia" class="form-label">Materia que cursaste <span aria-hidden="true">*</span></label>
+            <select id="materia" name="materia" class="form-select" required aria-describedby="err-materia">
+              <option value="">Elegí una materia</option>
+              <optgroup label="Primer año">
+                <option>Administración Empresarial I</option>
+                <option>Marketing</option>
+                <option>Gestión de las personas en las organizaciones</option>
+                <option>Introducción al derecho</option>
+                <option>Matemática empresarial I</option>
+                <option>Administración Empresarial II</option>
+                <option>Estadística Empresarial I</option>
+                <option>Contabilidad I</option>
+                <option>Escritura y oralidad</option>
+                <option>Historia Económica Mundial</option>
+              </optgroup>
+              <optgroup label="Segundo año">
+                <option>Comportamiento de compra y consumo</option>
+                <option>Introducción a la economía</option>
+                <option>Investigación de mercados</option>
+                <option>Publicidad y promoción</option>
+                <option>Estadística Empresarial II</option>
+                <option>Comunicación Multimedial</option>
+                <option>Contabilidad Gerencial</option>
+                <option>Logística y Distribución</option>
+                <option>Plataformas y negocios web</option>
+              </optgroup>
+              <optgroup label="Tercer año">
+                <option>Obligaciones, contratos y sociedades</option>
+                <option>Desarrollo e innovación en productos</option>
+                <option>Análisis de datos de mercado</option>
+                <option>Sistema de costos</option>
+                <option>Marketing estratégico</option>
+                <option>Inteligencia de negocios y analítica digital</option>
+                <option>Liderazgo y negociación</option>
+              </optgroup>
+              <optgroup label="Cuarto año">
+                <option>Dirección estratégica de ventas</option>
+                <option>Herramientas para análisis financiero</option>
+                <option>Estrategias de precios</option>
+                <option>Desarrollo internacional de negocios</option>
+                <option>Análisis y toma de decisiones en marketing</option>
+                <option>Estrategia de servicios</option>
+                <option>Consultoría</option>
+                <option>Construcción y gestión de marcas</option>
+                <option>Trabajo integrador final en marketing</option>
+              </optgroup>
+              <optgroup label="Optativas">
+                <option>Materia optativa</option>
+              </optgroup>
+            </select>
+            <small id="err-materia" class="campo-error">Elegí la materia que cursaste.</small>
+          </div>
+
+          <div class="mb-3">
+            <label for="profesor" class="form-label">Profesor o profesora <span aria-hidden="true">*</span></label>
+            <input id="profesor" name="profesor" type="text" class="form-control" autocomplete="off" minlength="3" required aria-describedby="err-profesor">
+            <small id="err-profesor" class="campo-error">Ingresá el nombre del profesor o profesora (mínimo 3 letras).</small>
+          </div>
+
+          <div class="mb-3">
+            <label for="anio" class="form-label">Año de cursada <span aria-hidden="true">*</span></label>
+            <select id="anio" name="anio" class="form-select" required aria-describedby="err-anio">
+              <option value="">Elegí el año</option>
+              <option>2026</option>
+              <option>2025</option>
+              <option>2024</option>
+            </select>
+            <small id="err-anio" class="campo-error">Indicá el año en que cursaste la materia.</small>
+          </div>
+
+          <div class="mb-3">
+            <label for="legajo" class="form-label">Legajo de alumno <span aria-hidden="true">*</span></label>
+            <input id="legajo" name="legajo" type="text" inputmode="numeric" class="form-control" pattern="[0-9]{6}" maxlength="6" required aria-describedby="ayuda-legajo err-legajo">
+            <small id="err-legajo" class="campo-error">Ingresá un legajo de 6 dígitos (solo números).</small>
+            <div id="ayuda-legajo" class="form-text">Se usa solo para verificar que sos alumno. No se muestra.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="resena" class="form-label">Tu experiencia <span aria-hidden="true">*</span></label>
+            <textarea id="resena" name="resena" rows="5" class="form-control" minlength="40" required aria-describedby="ayuda-resena err-resena"></textarea>
+            <small id="err-resena" class="campo-error">Contá tu experiencia con al menos 40 caracteres.</small>
+            <div id="ayuda-resena" class="form-text">Contá cómo dicta la materia, la exigencia y las evaluaciones. Mínimo 40 caracteres.</div>
+          </div>
+
+          <div class="form-check mb-4">
+            <input class="form-check-input" type="checkbox" id="criterios" name="criterios" required aria-describedby="err-criterios">
+            <label class="form-check-label" for="criterios">Acepto los criterios de publicación: sin ataques personales ni material de exámenes.</label>
+            <small id="err-criterios" class="campo-error">Tenés que aceptar los criterios de publicación para continuar.</small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg w-100">Enviar reseña</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container small">Inside · Plataforma independiente, sin vínculo institucional con UADE.</div>
+  </footer>
+</body>
+</html>
